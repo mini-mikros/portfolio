@@ -335,7 +335,7 @@ img {
 }
 
 .works-item:hover {
-  opacity: .9;
+  opacity: .7;
 }
 
 .works-img img {
@@ -343,9 +343,13 @@ img {
 }
 
 .works-name {
-  font-size: 13px;
   font-weight: 700;
   margin-top: 10px;
+}
+
+.works-name .material-symbols-outlined {
+  vertical-align: -.4rem;
+  margin-right: 2px;
 }
 
 .works-info {
@@ -685,10 +689,6 @@ img {
   }
 
   /* Works */
-  .works-name {
-    font-size: 12px;
-  }
-
   .works-info {
     margin-top: 3px;
   }
